@@ -5,30 +5,30 @@ If your question hasn't been asked before, we have setup a helpful template that
 
 To get there, click the "Issues" tab.
 When you get there, you will see a question already there. This is an example question so that you can explore what a well formatted question looks like:
-![first_question](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/first_question.png)
+![first_question](https://raw.githubusercontent.com/mitreac/b575f20/master/images/first_question.png)
 
 ## Issue tags
 Something to note is you should see tags next to the question entry. The purple 'question' tag represents that this is a question. The green 'resolved' tag lets users know that the question has been resolved. 
-![tags](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/tags.png)
+![tags](https://raw.githubusercontent.com/mitreac/b575f20/master/images/tags.png)
 
 For anybody that knows about GitHub, you may wonder why we don't just close the issue. Our reasoning is that we want a simple interface fore incoming users to quickly see the questions that have been asked instead of expecting them to navigate between open and closed questions.
 
 ## Asking a question
 If your question has not been asked before, click on the 'New Issue' button:
-![new_issue](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/new_issue.png)
+![new_issue](https://raw.githubusercontent.com/mitreac/b575f20/master/images/new_issue.png)
 
 This will take you to a screen that will ask you what kind of issue you want to create. Out of the options available, please select Question's 'Get Started'
-![question](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/get_started.png)
+![question](https://raw.githubusercontent.com/mitreac/b575f20/master/images/get_started.png)
 
 ---
 # The Template
 A screen will pop up that looks like this:
-![template](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/template.png)
+![template](https://raw.githubusercontent.com/mitreac/b575f20/master/images/template.png)
 
 This is a text-entry field that uses what is called Markdown formatting. For more information on how to use it, go to https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
 
 If, at any time, you want to see if how your question *looks* after formatting, click the 'Preview' tab:
-![preview](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/preview.png)
+![preview](https://raw.githubusercontent.com/mitreac/b575f20/master/images/preview.png)
 
 This will take your markdown formatted text and render it. The particularly helpful thing about markdown is that it allows us display code separate from text (something that Word and Canvas don't do well).
 
@@ -56,5 +56,5 @@ text-entry area. It *should* automatically add a line that looks like this:
 
 ---
 # Just fill out the relevant parts of the question template, and click 'Submit new issue'
-![submit](https://raw.githubusercontent.com/mitreac/b575f20/blob/master/images/submit.png)
+![submit](https://raw.githubusercontent.com/mitreac/b575f20/master/images/submit.png)
 
