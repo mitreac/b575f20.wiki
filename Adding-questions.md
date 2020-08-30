@@ -56,5 +56,5 @@ text-entry area. It *should* automatically add a line that looks like this:
 
 ---
 # Just fill out the relevant parts of the question template, and click 'Submit new issue'
-![submit](https://raw.githubusercontent.com/betteridiot/b575f19/master/assets/submit.png)
+![submit](https://raw.githubusercontent.com/cmitrea/b575f20/master/images/submit.png)
 
